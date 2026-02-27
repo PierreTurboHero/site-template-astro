@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: Update with client URL from site.config.ts
+Sitemap: https://example.fr/sitemap-index.xml
